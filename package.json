@@ -1,0 +1,16 @@
+{
+  "name": "project-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*"],
+  "engines": {"node": ">=22.12.0"},
+  "scripts": {
+    "dev:agent": "node apps/local-agent/src/server.mjs",
+    "dev:ui": "npm run dev --workspace=@project-hub/chatgpt-ui",
+    "dev:mcp": "node apps/mcp-server/src/index.mjs",
+    "build": "npm run build --workspace=@project-hub/chatgpt-ui",
+    "typecheck": "npm run typecheck --workspace=@project-hub/chatgpt-ui",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
