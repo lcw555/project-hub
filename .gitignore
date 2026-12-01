@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.*
+!.env.example
+.local/*
+!.local/config.example.json
+!.local/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
