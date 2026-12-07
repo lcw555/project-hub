@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Hub</title>
+<style>
+:root{color-scheme:light dark;font:14px system-ui,sans-serif;--text:light-dark(#181b23,#f2f3f5);--muted:light-dark(#545d70,#acb5c6);--border:light-dark(#e2e6ee,#414958);--surface:light-dark(#f6f8fc,#242936);--green:light-dark(#12643e,#77e4ac);--green-bg:light-dark(#def6e8,#143b29);--accent:light-dark(#1643b0,#9db8ff)}
+*{box-sizing:border-box}body{margin:0;color:var(--text)}main{border:1px solid var(--border);border-radius:20px;padding:20px;margin:4px;background:Canvas}h1,h2,p{margin:0}h1{font-size:22px;line-height:1.2}h2{font-size:15px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);margin-bottom:8px}.head,.card-head,.summary,.logs-title{display:flex;align-items:center;justify-content:space-between;gap:10px}.intro{margin-top:8px;color:var(--muted);line-height:1.5}.tag,.state{border-radius:999px;white-space:nowrap;padding:4px 9px;background:var(--surface);color:var(--muted);font-size:12px}.running{background:var(--green-bg);color:var(--green)}.summary{margin:20px 0 9px;color:var(--muted);font-size:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:10px}.card{border:1px solid var(--border);border-radius:14px;padding:13px;min-width:0}.detail{margin-top:6px;font-size:12px;color:var(--muted)}button{margin-top:12px;padding:6px 10px;border:1px solid var(--border);border-radius:8px;color:var(--accent);background:var(--surface);font:inherit;font-size:12px;cursor:pointer}button:hover{border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button[aria-pressed=true]{border-color:var(--accent);font-weight:700}.logs{margin-top:15px;border-radius:14px;padding:12px;background:var(--surface)}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0;font:12px/1.6 ui-monospace,monospace}#notice{margin-top:14px;color:var(--muted);font-size:12px}[hidden]{display:none}
+</style>
+<main>
+  <p class="eyebrow">DEVELOPER WORKSPACE</p>
+  <div class="head"><h1>Project Hub</h1><span class="tag">演示 · 只读</span></div>
+  <p class="intro">在对话里查看开发项目的状态与日志。不读取本机项目。</p>
+  <div class="summary"><strong>项目</strong><span id="count"></span></div>
+  <div class="cards" id="cards"></div>
+  <p id="notice" role="status">正在读取项目列表…</p>
+  <section id="logs" class="logs" hidden aria-labelledby="log-heading" aria-live="polite">
+    <div class="logs-title"><h2 id="log-heading">演示日志</h2><span class="tag">样例</span></div>
+    <pre id="log-body"></pre>
+  </section>
+</main>
+<!-- APP_SCRIPT -->

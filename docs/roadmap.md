@@ -19,7 +19,7 @@
 ## M2：ChatGPT 内嵌界面
 
 - 官方 MCP SDK
-- MCP Apps UI 资源与工具契约
+- MCP Apps UI 资源与工具契约：已提供只读样例面板，宿主验收待完成
 - 受认证的本地连接方案
 - 验证 ChatGPT 宿主支持与权限边界
 

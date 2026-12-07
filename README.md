@@ -4,14 +4,14 @@
 
 **这是独立开发项目，不是 Buildship 的扩展。** 目标是在 ChatGPT 内，通过可视化项目卡片和按钮控制本机授权开发项目，并让 Codex 使用同一套管理工具。
 
-当前交付的是 **Windows Local Agent + React/Vite 本地 Web Dashboard + Codex MCP STDIO 适配器**，已在 GitHub 上提交源码。**尚未实现 ChatGPT Apps SDK 内嵌界面，不应误认为插件已经安装到 ChatGPT。**
+当前交付的是 **Windows Local Agent + React/Vite 本地 Web Dashboard + Codex MCP STDIO 适配器**，已在 GitHub 上提交源码。**另有独立的 [ChatGPT MCP Apps 只读演示](docs/chatgpt-app.md)，提供内嵌项目卡片与样例日志，尚未安装到 ChatGPT 或接入真实项目。**
 
 ## 项目状态
 
 - 仓库：[lcw555/project-hub](https://github.com/lcw555/project-hub)（Public，由所有者选择公开）
 - CI：GitHub Actions 的依赖安装、Node 自动化测试、TypeScript typecheck、React build 已通过（Linux）
 - 待验收：Windows 真机下的 Agent、`taskkill.exe` 进程树管理、真实浏览器交互
-- 未实现：ChatGPT MCP Apps UI、远程安全连接、Git/SVN 修改操作、依赖安装、构建发布流水线、Windows 安装包
+- 待接入：ChatGPT 宿主端到端验收、真实项目的远程安全连接、Git/SVN 修改操作、依赖安装、构建发布流水线、Windows 安装包
 
 > 此仓库是直接通过 GitHub 连接初始化的独立 MVP，和此前聊天交付的 ZIP 可能存在文件差异。后续以 GitHub `main` 为准。
 

@@ -11,6 +11,9 @@
     "dev:mcp": "node apps/mcp-server/src/index.mjs",
     "build": "npm run build --workspace=@project-hub/chatgpt-ui",
     "typecheck": "npm run typecheck --workspace=@project-hub/chatgpt-ui",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "dev:chatgpt": "npm run start --workspace=@project-hub/chatgpt-app",
+    "build:chatgpt": "npm run build --workspace=@project-hub/chatgpt-app",
+    "test:chatgpt": "npm run build:chatgpt && node --test apps/chatgpt-app/*.test.mjs"
   }
 }
